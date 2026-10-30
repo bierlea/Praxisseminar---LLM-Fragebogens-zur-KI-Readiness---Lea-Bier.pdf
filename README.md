@@ -1,5 +1,5 @@
-# Praxisseminar---LLM-Fragebogens-zur-KI-Readiness---Lea-Bier.pdf
-Ablageort für Praxisseminar
+# Praxisseminar - LLM Fragebogens zur I-Readiness - Lea Bier.pdf
+Ablageort für Praxisseminararbeit
 
 # Ergänzende Materialien & Dokumentation
 
