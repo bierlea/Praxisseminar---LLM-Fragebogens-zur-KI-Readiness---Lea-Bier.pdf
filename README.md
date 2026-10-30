@@ -1,4 +1,4 @@
-# Praxisseminar---LLM-Fragebogens-zur-KI-Readiness---Lea-Bier.pdf
+[Blau P M (1964). Exchange and power in social life. John Wiley & Sons.pdf](https://github.com/user-attachments/files/34204714/Blau.P.M.1964.Exchange.and.power.in.social.life.John.Wiley.Sons.pdf)# Praxisseminar---LLM-Fragebogens-zur-KI-Readiness---Lea-Bier.pdf
 Ablageort für Praxisseminar
 
 # Ergänzende Materialien & Dokumentation
@@ -13,22 +13,22 @@ Dieses Repository enthält die vollständigen Anhänge (Anhang A bis G) sowie de
 ## Übersicht der Anhänge
 
 ### Anhang A: Dokumentation der Quellenanalyse
-* **Datei:** [NotebookLM_Chat.pdf](https://github.com/user-attachments/files/34204487/NotebookLM_Chat.pdf)
+* [NotebookLM_Chat.pdf](https://github.com/user-attachments/files/34204487/NotebookLM_Chat.pdf)
 
 ### Anhang B & C: Masterprompts
 * **Anhang B (Masterprompt V1):** 
-  *Datei:* [ChatGPT_Fragebogenentwicklung Masterprompt V1.pdf](https://github.com/user-attachments/files/34204492/ChatGPT_Fragebogenentwicklung.Masterprompt.V1.pdf)
+  [ChatGPT_Fragebogenentwicklung Masterprompt V1.pdf](https://github.com/user-attachments/files/34204492/ChatGPT_Fragebogenentwicklung.Masterprompt.V1.pdf)
 * **Anhang C (Masterprompt V2):** 
-  *Datei:* [ChatGPT_Fragebogenentwicklung Masterprompt V2.pdf](https://github.com/user-attachments/files/34204494/ChatGPT_Fragebogenentwicklung.Masterprompt.V2.pdf)
+  [ChatGPT_Fragebogenentwicklung Masterprompt V2.pdf](https://github.com/user-attachments/files/34204494/ChatGPT_Fragebogenentwicklung.Masterprompt.V2.pdf)
 
 ### Anhang D: Vergleichsbasis (Ohne Masterprompt)
-* **Datei:** [NotebookLM_Basisfragebogen.pdf](https://github.com/user-attachments/files/34204501/NotebookLM_Basisfragebogen.pdf)
+* [NotebookLM_Basisfragebogen.pdf](https://github.com/user-attachments/files/34204501/NotebookLM_Basisfragebogen.pdf)
 
 ### Anhang E: Anwendung des Masterprompts in ChatGPT
 * **Anhang E1:** 
-  *Datei:* [ChatGPT_KI_Readiness_Fragebogen_V1.pdf](https://github.com/user-attachments/files/34204522/ChatGPT_KI_Readiness_Fragebogen_V1.pdf)
+  [ChatGPT_KI_Readiness_Fragebogen_V1.pdf](https://github.com/user-attachments/files/34204522/ChatGPT_KI_Readiness_Fragebogen_V1.pdf)
 * **Anhang E2:** 
-  *Datei:* [ChatGPT_KI_Readiness_Fragebogen_V2.pdf](https://github.com/user-attachments/files/34204523/ChatGPT_KI_Readiness_Fragebogen_V2.pdf)
+  [ChatGPT_KI_Readiness_Fragebogen_V2.pdf](https://github.com/user-attachments/files/34204523/ChatGPT_KI_Readiness_Fragebogen_V2.pdf)
 
 ### Anhang F: Human-in-the-Loop-Evaluation & Rückkopplungsschleifen
 * **Anhang F1:** Wissenschaftlich-methodische Prüfung in M365 Copilot [m356_Fragebogenentwicklung.pdf](https://github.com/user-attachments/files/34204536/m356_Fragebogenentwicklung.pdf)
@@ -41,7 +41,39 @@ Dieses Repository enthält die vollständigen Anhänge (Anhang A bis G) sowie de
 * **Anhang F5:** F1-Umsetzungsstand 2 [m356_KI_Readiness_Fragebogen_F1_final_v2.pdf](https://github.com/user-attachments/files/34204594/m356_KI_Readiness_Fragebogen_F1_final_v2.pdf)
 
 ### Anhang G: Finaler KI-Readiness-Fragebogen F1
-* **Datei:** [m356_KI_Readiness_Fragebogen_F1_FINAL_LAYOUT.pdf](https://github.com/user-attachments/files/34204598/m356_KI_Readiness_Fragebogen_F1_FINAL_LAYOUT.pdf)
+* [m356_KI_Readiness_Fragebogen_F1_FINAL_LAYOUT.pdf](https://github.com/user-attachments/files/34204598/m356_KI_Readiness_Fragebogen_F1_FINAL_LAYOUT.pdf)
 
 ---
-*Hinweis: Das NotebookLM-Notebook dient als interaktiver Begleiter zur Einsicht in die zugrundeliegenden Quellen sowie die Modellierung des Masterprompts.*
+
+## Verwendete Quellen 
+* [Venkatesh et al (2012) - Consumer acceptance and use of information technology extending the unified theory of acceptance and use of technology.pdf](https://github.com/user-attachments/files/34204741/Venkatesh.et.al.2012.-.Consumer.acceptance.and.use.of.information.technology.extending.the.unified.theory.of.acceptance.and.use.of.technology.pdf)
+* [Venkatesh et al (2003) - User acceptance of information technology.pdf](https://github.com/user-attachments/files/34204739/Venkatesh.et.al.2003.-.User.acceptance.of.information.technology.pdf)
+* [Trist & Bamforth (1951) - Some social and psychological consequences of the Longwall Method of coal-getting. Human Relations_FB1,.pdf](https://github.com/user-attachments/files/34204738/Trist.Bamforth.1951.-.Some.social.and.psychological.consequences.of.the.Longwall.Method.of.coal-getting.Human.Relations_FB1.pdf)
+* [Schaufeli et al (2006) - The measurement of work engagement with a short questionnaire.pdf](https://github.com/user-attachments/files/34204737/Schaufeli.et.al.2006.-.The.measurement.of.work.engagement.with.a.short.questionnaire.pdf)
+* [Ranganathan & Caduff (2023) – Designing and validating a research questionnaire (Perspectives in Clinical Research) - PCR-14-152.pdf](https://github.com/user-attachments/files/34204736/Ranganathan.Caduff.2023.Designing.and.validating.a.research.questionnaire.Perspectives.in.Clinical.Research.-.PCR-14-152.pdf)
+* [Porst R (2014) - Fragebogen Ein Arbeitsbuch.pdf](https://github.com/user-attachments/files/34204735/Porst.R.2014.-.Fragebogen.Ein.Arbeitsbuch.pdf)
+* [PODSAK~1.PDF](https://github.com/user-attachments/files/34204734/PODSAK.1.PDF)
+* [Peffers et al (2007) - A Design Science Research Methodology.pdf](https://github.com/user-attachments/files/34204733/Peffers.et.al.2007.-.A.Design.Science.Research.Methodology.pdf)
+* [Paetow et al. (2026) - Task-Technology Fit in Virtual Reality_FB3.pdf](https://github.com/user-attachments/files/34204732/Paetow.et.al.2026.-.Task-Technology.Fit.in.Virtual.Reality_FB3.pdf)
+* [Morrison-Smith & Ruiz (2020) - Challenges and barriers in distributed teams A review.pdf](https://github.com/user-attachments/files/34204731/Morrison-Smith.Ruiz.2020.-.Challenges.and.barriers.in.distributed.teams.A.review.pdf)
+* [Minaee et al (2024) - Large Language Models - A Survey_2402.06196v3.pdf](https://github.com/user-attachments/files/34204730/Minaee.et.al.2024.-.Large.Language.Models.-.A.Survey_2402.06196v3.pdf)
+* [Liu et al. (2024) – Lost in the Middle - How Language Models Use Long Contexts - 2024.tacl-1.9.pdf](https://github.com/user-attachments/files/34204728/Liu.et.al.2024.Lost.in.the.Middle.-.How.Language.Models.Use.Long.Contexts.-.2024.tacl-1.9.pdf)
+* [Lewis et al (2020) – Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks.pdf](https://github.com/user-attachments/files/34204727/Lewis.et.al.2020.Retrieval-Augmented.Generation.for.Knowledge-Intensive.NLP.Tasks.pdf)
+* [Kishore et al (2021) – Practical Guidelines to Develop and Evaluate a Questionnaire (Indian Dermatology Online Journal).pdf](https://github.com/user-attachments/files/34204726/Kishore.et.al.2021.Practical.Guidelines.to.Develop.and.Evaluate.a.Questionnaire.Indian.Dermatology.Online.Journal.pdf)
+* [Golden & Gajendran (2019) - Unpacking the role of a telecommuter's job in their performance Examining job complexity discretion and interdependence.pdf](https://github.com/user-attachments/files/34204724/Golden.Gajendran.2019.-.Unpacking.the.role.of.a.telecommuter.s.job.in.their.performance.Examining.job.complexity.discretion.and.interdependence.pdf)
+* [Gao et al (2023) – Retrieval-Augmented Generation for Large Language Models - A Survey - 2312.10997v5.pdf](https://github.com/user-attachments/files/34204723/Gao.et.al.2023.Retrieval-Augmented.Generation.for.Large.Language.Models.-.A.Survey.-.2312.10997v5.pdf)
+* [Dong et al (2024) – A Survey on In-Context Learning.pdf](https://github.com/user-attachments/files/34204722/Dong.et.al.2024.A.Survey.on.In-Context.Learning.pdf)
+* [Do Khac et al (2025) - Divisional perspectives on trust in generative AI_FB4.pdf](https://github.com/user-attachments/files/34204721/Do.Khac.et.al.2025.-.Divisional.perspectives.on.trust.in.generative.AI_FB4.pdf)
+* [Delgado-Chaves et al (2025) – The emerging role of large language models in systematic reviews (PNAS).pdf](https://github.com/user-attachments/files/34204720/Delgado-Chaves.et.al.2025.The.emerging.role.of.large.language.models.in.systematic.reviews.PNAS.pdf)
+* [Cherns, A (1976) - The principles of sociotechnical design. Human Relations.pdf](https://github.com/user-attachments/files/34204719/Cherns.A.1976.-.The.principles.of.sociotechnical.design.Human.Relations.pdf)
+* [Cherns A (1976) - The principles of sociotechnical design. Human Relations.pdf](https://github.com/user-attachments/files/34204718/Cherns.A.1976.-.The.principles.of.sociotechnical.design.Human.Relations.pdf)
+* [Brown et al (2020) – Language Models are Few-Shot Learners.pdf](https://github.com/user-attachments/files/34204716/Brown.et.al.2020.Language.Models.are.Few-Shot.Learners.pdf)
+[Baur & Blasius (2014) – Fragebogen Ein Arbeitsbuch (Springer VS;Handbuch) - 978-3-531-18939-0.pdf](https://github.com/user-attachments/files/34204712/Baur.Blasius.2014.Fragebogen.Ein.Arbeitsbuch.Springer.VS.Handbuch.-.978-3-531-18939-0.pdf)
+* [Zhao et al (2025) - A Survey of Large Language Models.pdf](https://github.com/user-attachments/files/34204711/Zhao.et.al.2025.-.A.Survey.of.Large.Language.Models.pdf)
+* [Wichmann et al (2026) - Soziotechnische Analyse Virtual Meetings_FB5.pdf](https://github.com/user-attachments/files/34204710/Wichmann.et.al.2026.-.Soziotechnische.Analyse.Virtual.Meetings_FB5.pdf)
+* [Wichmann et al (2025) - An Integrated Theoretical Model to Predict the Intention to Use Energy Monitoring Applications. Evidence from Germany_FB2.pdf](https://github.com/user-attachments/files/34204709/Wichmann.et.al.2025.-.An.Integrated.Theoretical.Model.to.Predict.the.Intention.to.Use.Energy.Monitoring.Applications.Evidence.from.Germany_FB2.pdf)
+* [Wichmann et al (2024) – Acceptance of AI in Health Care for Short- and Long-Term Treatments_FG1.pdf](https://github.com/user-attachments/files/34204708/Wichmann.et.al.2024.Acceptance.of.AI.in.Health.Care.for.Short-.and.Long-Term.Treatments_FG1.pdf)
+* [Wei et al (2022) – Chain-of-Thought Prompting Elicits Reasoning in Large Language Models.pdf](https://github.com/user-attachments/files/34204707/Wei.et.al.2022.Chain-of-Thought.Prompting.Elicits.Reasoning.in.Large.Language.Models.pdf)
+
+---
+*Hinweis: Falls Dokumente fehlen sollten, gerne kurz anfragen, ich liefere sie sofort nach.*
