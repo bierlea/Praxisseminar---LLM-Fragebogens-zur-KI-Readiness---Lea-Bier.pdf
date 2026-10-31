@@ -2,7 +2,7 @@
 Dieses Repository enthält die vollständigen Anhänge (Anhang A bis G) sowie den Audit-Trail zur Masterarbeit über die LLM-gestützte Fragebogenkonstruktion.
 
 ## Praxis Seminararbeit
-* [LLM-gestützte Entwicklung eines wissenschaftlich fundierten Fragebogens zur KI-Readiness_Lea_Bier.pdf](https://github.com/user-attachments/files/34205049/LLM-gestutzte.Entwicklung.eines.wissenschaftlich.fundierten.Fragebogens.zur.KI-Readiness_Lea_Bier.pdf)
+* [LLM-gestützte Entwicklung eines wissenschaftlich fundierten Fragebogens zur KI-Readiness_Lea_Bier.pdf](https://github.com/user-attachments/files/34218816/LLM-gestutzte.Entwicklung.eines.wissenschaftlich.fundierten.Fragebogens.zur.KI-Readiness_Lea_Bier.pdf)
 
 
 ---
