@@ -32,15 +32,14 @@ Dieses Repository enthält die vollständigen Anhänge (Anhang A bis G) sowie de
 * **Anhang E2:** 
   [ChatGPT_KI_Readiness_Fragebogen_V2.pdf](https://github.com/user-attachments/files/34204523/ChatGPT_KI_Readiness_Fragebogen_V2.pdf)
 
-### Anhang F: Human-in-the-Loop-Evaluation & Rückkopplungsschleifen
-* **Anhang F1:** Wissenschaftlich-methodische Prüfung in M365 Copilot [m356_Fragebogenentwicklung.pdf](https://github.com/user-attachments/files/34204536/m356_Fragebogenentwicklung.pdf)
-)
-* **Anhang F2:** NotebookLM-Gegenprüfung – Zwischenstand 1 [NotebookLM_KI_Readiness_Fragebogen_F1_V1.pdf](https://github.com/user-attachments/files/34204548/NotebookLM_KI_Readiness_Fragebogen_F1_V1.pdf)
-)
-* **Anhang F3:** NotebookLM-Gegenprüfung – Zwischenstand 2 [NotebookLM_KI_Readiness_Fragebogen_F1_V2.pdf](https://github.com/user-attachments/files/34204559/NotebookLM_KI_Readiness_Fragebogen_F1_V2.pdf)
+### Anhang F: Anwendung des finalen Masterprompts in Microsoft 365 Copilot
+* **Anhang F1:** Wissenschaftlich-methodische Prüfung in Microsoft 365 Copilot [m356_Fragebogenentwicklung.pdf](https://github.com/user-attachments/files/34204536/m356_Fragebogenentwicklung.pdf)
+
+* **Anhang F2:** F1-Zwischenstand 1 [m365_KI_Readiness_Fragebogen_F1_V1.pdf](https://github.com/user-attachments/files/34217527/m365_KI_Readiness_Fragebogen_F1_V1.pdf)
+* **Anhang F3:** F1 Zwischenstand 2 [m365_KI_Readiness_Fragebogen_F1_V2.pdf](https://github.com/user-attachments/files/34217539/m365_KI_Readiness_Fragebogen_F1_V2.pdf)
 
 * **Anhang F4:** F1-Umsetzungsstand 1 [m356_KI_Readiness_Fragebogen_F1_final_v1.pdf](https://github.com/user-attachments/files/34204592/m356_KI_Readiness_Fragebogen_F1_final_v1.pdf)
-* **Anhang F5:** F1-Umsetzungsstand 2 [m356_KI_Readiness_Fragebogen_F1_final_v2.pdf](https://github.com/user-attachments/files/34204594/m356_KI_Readiness_Fragebogen_F1_final_v2.pdf)
+* **Anhang F5:** Technischer F1-Umsetzungsstand 2 [m356_KI_Readiness_Fragebogen_F1_final_v2.pdf](https://github.com/user-attachments/files/34204594/m356_KI_Readiness_Fragebogen_F1_final_v2.pdf)
 
 ### Anhang G: Finaler KI-Readiness-Fragebogen F1
 * [m356_KI_Readiness_Fragebogen_F1_FINAL_LAYOUT.pdf](https://github.com/user-attachments/files/34204598/m356_KI_Readiness_Fragebogen_F1_FINAL_LAYOUT.pdf)
