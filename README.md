@@ -1,12 +1,6 @@
 # Praxisseminar - LLM Fragebogens zur I-Readiness - Lea Bier.pdf
 Dieses Repository enthält die vollständigen Anhänge (Anhang A bis G) sowie den Audit-Trail zur Masterarbeit über die LLM-gestützte Fragebogenkonstruktion.
 
-## Praxis Seminararbeit
-* [LLM-gestützte Entwicklung eines wissenschaftlich fundierten Fragebogens zur KI-Readiness_Lea_Bier.pdf](https://github.com/user-attachments/files/34218816/LLM-gestutzte.Entwicklung.eines.wissenschaftlich.fundierten.Fragebogens.zur.KI-Readiness_Lea_Bier.pdf)
-
-
----
-
 ## Zentraler Workspace
 * **NotebookLM Workspace:** [Hier klicken, um das NotebookLM-Workspace zu öffnen](https://notebook.google.com/notebook/f5f71361-5518-4a64-bf3c-a9a48db17071)
 
